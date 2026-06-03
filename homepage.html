@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allan Bridjith | Portfolio</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="index.html/Imagess/allan.png">
+  
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f4ede3;
+      color: #4f3a2a;
+      line-height: 1.6;
+    }
+
+    .hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(rgba(84, 58, 35, 0.75), rgba(149, 111, 78, 0.55)),
+        url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=2000")
+        center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff5ea;
+      padding: 40px 20px;
+    }
+
+    .hero-content {
+      max-width: 1100px;
+      width: 100%;
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+      height: 100%;
+    }
+
+    .hero-text {
+      flex: 1 1 420px;
+      min-width: 280px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .profile-pic {
+      width: auto;
+      max-width: 420px;
+      min-width: 260px;
+      height: 100%;
+      border-radius: 24px;
+      object-fit: cover;
+      border: 5px solid rgba(255, 245, 234, 0.9);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      align-self: stretch;
+      flex: 0 0 auto;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      margin-bottom: 10px;
+    }
+
+    .hero h3 {
+      font-size: 24px;
+      color: #f4e1d2;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 750px;
+      margin: 0 auto 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #8b6b54;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 30px;
+      margin: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #745643;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid rgba(255, 245, 234, 0.9);
+      color: #fff5ea;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 45px 0;
+    }
+
+    .section {
+      background: #fff4ed;
+      margin-bottom: 25px;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(93, 70, 52, 0.12);
+    }
+
+    h2 {
+      color: #7a5238;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #efd8c5;
+      padding-bottom: 8px;
+    }
+
+    .contact-info {
+      margin-top: 18px;
+      font-size: 15px;
+    }
+
+    .contact-info p {
+      margin: 5px 0;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills span {
+      background: #ebdccf;
+      color: #5a3f2a;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .project {
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #e8d7cc;
+    }
+
+    .project:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .project h3 {
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 8px;
+    }
+
+    .why-hire {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+
+    .why-hire div {
+      background: #ede0d6;
+      padding: 15px;
+      border-radius: 10px;
+      color: #5e3f2b;
+      font-weight: bold;
+    }
+
+    .company-card {
+      background:
+        linear-gradient(rgba(255, 250, 244, 0.94), rgba(255, 250, 244, 0.94)),
+        url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=2000")
+        center/cover no-repeat;
+    }
+
+    a {
+      color: #8b6b54;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #5d3f2f;
+      color: #f7efe6;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+      }
+
+      .hero-text {
+        width: 100%;
+        padding: 20px 0;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .hero h3 {
+        font-size: 20px;
+      }
+
+      .profile-pic {
+        width: clamp(220px, 70%, 320px);
+        height: auto;
+        align-self: center;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero h3 {
+        font-size: 18px;
+      }
+
+      .profile-pic {
+        width: 180px;
+        height: 280px;
+      }
+
+      .section {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Allan Bridjith</h1>
+
+        <h3>Founder & CEO, Spaco Work Hubs Pvt. Ltd. | Core PHP Developer | Medical Billing, Multilingual Data Processing & Project Operations</h3>
+
+        <p>
+          Experienced professional specializing in recruitment, medical billing,
+          data entry, workforce management, project coordination, and administrative operations.
+        </p>
+
+        <a href="#portfolio" class="btn">View Portfolio</a>
+        <a href="https://spaco.work/" target="_blank" class="btn btn-outline">Visit Company</a>
+
+        <div class="contact-info">
+          <p>Email: allan@spaco.work</p>
+          <p>Mobile: +91 9003451861</p>
+          <p>Location: Tamil Nadu, India</p>
+        </div>
+      </div>
+
+      <!-- Replace this image path with Allan's actual photo -->
+      <img src="index.html/Imagess/allan.png" alt="Allan Bridjith" class="profile-pic">
+    </div>
+  </header>
+
+  <div class="container" id="portfolio">
+
+    <section class="section">
+    <h2>About Me</h2>
+
+    <p>
+        Founder & CEO of Spaco Work Hubs Pvt. Ltd. with extensive experience in
+        business operations, project management, workforce management, and technology solutions.
+        Successfully leading multiple teams across Medical Billing, Multilingual Data Processing,
+        Recruitment, and Business Support Services.
+    </p><br>
+
+    <p>
+        A Core PHP Developer with strong expertise in developing business applications,
+        managing large-scale operational projects, and delivering client-focused solutions.
+        Experienced in handling Medical Billing operations, German and Spanish language
+        data processing projects, recruitment activities, employee management, and
+        end-to-end project execution while ensuring quality, productivity, and client satisfaction.
+    </p>
+</section>
+
+    <section class="section company-card">
+    <h2>Organization</h2>
+
+    <h3>
+        <a href="https://spaco.work/" target="_blank">
+            Spaco Work Hubs Pvt. Ltd.
+        </a>
+    </h3><br>
+
+    <p>
+        Spaco Work Hubs Pvt. Ltd. is a leading business support and workspace solutions
+        company offering Recruitment Services, Medical Billing Operations, Multilingual Data
+        Processing, IT Development Services, Managed Workforce Solutions, Business Process
+        Outsourcing (BPO), Incubation Support, and Enterprise Office Infrastructure.
+    </p><br>
+
+    <p>
+        Under the leadership of Allan Bridjith, the organization manages dedicated teams
+        for Medical Billing, German and Spanish Data Processing Projects, Recruitment,
+        Technology Development, and Client Operations, delivering scalable and high-quality
+        solutions to businesses across various industries.
+    </p><br>
+
+    <p>
+        The company is committed to innovation, operational excellence, workforce development,
+        and helping organizations grow through reliable technology and business support services.
+    </p>
+</section>
+    <section class="section">
+      <h2>Core Skills</h2>
+      <div class="skills">
+        <span>Data Entry</span>
+        <span>Medical Billing</span>
+        <span>Recruitment Coordination</span>
+        <span>Candidate Screening</span>
+        <span>Interview Scheduling</span>
+        <span>Project Coordination</span>
+        <span>PDF to Excel</span>
+        <span>PDF to Word</span>
+        <span>Copy Paste Tasks</span>
+        <span>Web Research</span>
+        <span>Data Collection</span>
+        <span>Microsoft Excel</span>
+        <span>Google Sheets</span>
+        <span>Data Validation</span>
+        <span>Virtual Assistant</span>
+        <span>German Data Processing</span>
+        <span>Spanish Data Processing</span>
+        <span>Business Operations Management</span>
+        <!-- <span>Team Leadership & Workforce Management</span> -->
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Tools & Software</h2>
+      <div class="skills">
+          <span>Microsoft Excel</span>
+          <span>Microsoft Word</span>
+          <span>Google Sheets</span>
+          <span>Google Docs</span>
+          <span>Google Workspace</span>
+          <span>Adobe Acrobat</span>
+          <!-- <span>CRM Management Systems</span> -->
+          <span>Medical Billing Software</span>
+          <!-- <span>Core PHP</span> -->
+          <span>MySQL Database</span>
+          <span>WordPress</span>
+          <!-- <span>Visual Studio Code</span> -->
+          <span>Recruitment Coordination</span>
+          <span>Candidate Screening</span>
+          <span>Interview Scheduling</span>
+          <span>Project Coordination</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Portfolio Projects</h2>
+
+      <div class="project">
+        <h3>Medical Billing Data Entry</h3>
+        <p>
+          Processed medical billing records by reviewing forms and accurately entering
+          patient and billing information into the system.
+        </p>
+        <ul>
+          <li>Medical data verification</li>
+          <li>Billing information entry</li>
+          <li>Error checking and data validation</li>
+          <li>Confidential record maintenance</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>Recruitment Coordination</h3>
+        <p>
+          Supported recruitment activities by handling candidate communication,
+          interview scheduling, follow-ups, and basic screening.
+        </p>
+        <ul>
+          <li>Candidate coordination</li>
+          <li>Interview scheduling</li>
+          <li>Follow-up communication</li>
+          <li>Recruitment tracker maintenance</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>PDF to Excel Conversion</h3>
+        <p>
+          Converted PDF files containing tables and records into organized Excel spreadsheets.
+        </p>
+        <ul>
+          <li>Extracted text and numerical data</li>
+          <li>Maintained table formatting</li>
+          <li>Organized rows and columns properly</li>
+          <li>Checked accuracy before submission</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <h3>German Language Data Processing</h3>
+        <p>
+          Worked on German-language data entry and document processing projects requiring
+          careful handling of multilingual content.
+        </p>
+        <ul>
+          <li>German text data entry</li>
+          <li>Information verification</li>
+          <li>Spreadsheet management</li>
+          <li>Data organization</li>
+        </ul>
+      </div>
+
+      <div class="project">
+    <h3>Virtual Assistance & Administrative Support</h3>
+    <p>
+        Provided virtual assistance services by managing administrative tasks,
+        data organization, email communication, scheduling, and client support activities
+        to ensure smooth business operations.
+    </p>
+    <ul>
+        <li>Email and calendar management</li>
+        <li>Data entry and document organization</li>
+        <li>Client communication and follow-ups</li>
+        <li>Administrative and operational support</li>
+    </ul>
+</div>
+
+      <div class="project">
+        <h3>Web Research & Lead Generation</h3>
+        <p>
+          Collected business information and contact details through online research.
+        </p>
+        <ul>
+          <li>Company research</li>
+          <li>Contact information collection</li>
+          <li>Excel reporting</li>
+          <li>Accurate lead database creation</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <section class="section">
+      <h2>Why Hire Me?</h2>
+      <div class="why-hire">
+        <div>High Accuracy</div>
+        <div>Fast Turnaround</div>
+        <div>Strong Attention to Detail</div>
+        <div>Confidential Data Handling</div>
+        <div>Professional Communication</div>
+        <div>Flexible Working Hours</div>
+        <div>Candidate Coordination</div>
+        <div>Project Support</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Languages</h2>
+      <div class="skills">
+        <span>English</span>
+        <span>Tamil</span>
+        <span>German Data Processing</span>
+        <span>Spanish Data Processing</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Availability</h2>
+      <p>
+        Available for data entry projects, medical billing projects, PDF conversion,
+        Excel work, Google Sheets tasks, web research, recruitment support,
+        administrative support, and long-term projects.
+      </p>
+    </section>
+
+  </div>
+<footer style=padding:40px 20px;text-align:center;">
+    
+    <h3 style="font-size:28px;margin-bottom:10px;">
+        Allan Bridjith
+    </h3>
+
+    <p style="font-size:16px;color:#cbd5e1;margin-bottom:10px;">
+        Founder & CEO, Spaco Work Hubs Pvt. Ltd.
+    </p>
+
+    <p style="max-width:800px;margin:0 auto 15px;color:#cbd5e1;line-height:1.8;">
+        Leading business operations, recruitment solutions, medical billing services,
+        multilingual data processing, workforce management, and technology-driven business support services.
+    </p>
+
+    <p style="margin-bottom:15px;">
+        🌐
+        <a href="https://spaco.work/"
+           target="_blank"
+           style=text-decoration:none;font-weight:bold;">
+            www.spaco.work
+        </a>
+    </p>
+
+    <hr style="border:0;border-top:1px solid ;margin:20px auto;width:80%;">
+
+    <p style="font-size:14px;color:#94a3b8;">
+        © 2026 Allan Bridjith | Spaco Work Hubs Pvt. Ltd. | All Rights Reserved
+    </p>
+
+</footer>
+
+</body>
+</html>
